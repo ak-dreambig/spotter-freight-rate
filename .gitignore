@@ -1,0 +1,3 @@
+data/train-test.csv
+data/validation.csv
+__pycache__/
